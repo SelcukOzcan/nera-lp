@@ -58,23 +58,14 @@
 
 .shell { width: min(100% - 2rem, 1370px); margin: 1rem auto; display: grid; gap: 1rem; }
 .shell > section { border-radius: 1.35rem; }
-.options, .guide, .plan, .faq, .contact { padding: clamp(1.4rem, 4vw, 4rem); }
-.options, .guide, .faq { background: var(--youth-cream); }
+.options, .plan, .faq, .contact { padding: clamp(1.4rem, 4vw, 4rem); }
+.options, .faq { background: var(--youth-cream); }
 .shell h2 { font-size: clamp(2rem, 3.5vw, 3.65rem); line-height: 1.08; }
 .sectionHeading {
   display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: end;
   gap: 1rem 3rem; margin-bottom: 1.85rem;
 }
 .sectionHeading > p { margin: 0; max-width: 38rem; color: var(--muted); }
-.guide {
-  display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
-  align-items: center; gap: 1.45rem clamp(1.75rem, 5vw, 5rem);
-}
-.guide dl { display: grid; gap: .75rem; margin: 0; }
-.guide dl div { padding: 1rem 1.15rem; border-radius: .8rem; background: #f4e7dc; }
-.guide dt { font-weight: 750; }
-.guide dd { margin: .27rem 0 0; color: #695048; }
-
 .optionNav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; margin-bottom: 1.15rem; }
 .optionNav a {
   display: grid; min-height: 44px; place-items: center; padding: .5rem; border: 1px solid #dcc2b5;
@@ -206,7 +197,7 @@
   .intro { margin-top: .7rem; }
   .heroPhoto { aspect-ratio: 1.8; border-top-right-radius: 2.75rem; }
   .heroActions { gap: .5rem; }
-  .guide, .cards, .approach, .faq, .contact, .planSteps { grid-template-columns: minmax(0, 1fr); }
+  .cards, .approach, .faq, .contact, .planSteps { grid-template-columns: minmax(0, 1fr); }
   .optionNav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .doctor { min-height: 0; aspect-ratio: 1.4; }
   .approachCopy dl > div { grid-template-columns: 1fr; gap: .05rem; }

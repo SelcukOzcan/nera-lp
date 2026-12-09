@@ -82,17 +82,6 @@ export default function YouthCarePage() {
         </section>
 
         <div className={styles.shell}>
-          <section className={styles.guide} id="rehber" aria-labelledby="youth-guide">
-            <div>
-              <p className={styles.kicker}>Kısa rehber</p>
-              <h2 id="youth-guide">Gençlik aşısı ve mezoterapi <em>arasındaki fark ne?</em></h2>
-            </div>
-            <dl>
-              <div><dt>Gençlik aşısı</dt><dd>Cilt görünümüne yönelik farklı medikal estetik uygulamalar için kullanılan bir ifadedir. Bu ad altında içerikleri ve uygulama biçimleri değişen seçenekler bulunur.</dd></div>
-              <div><dt>Mezoterapi</dt><dd>Seçilen içeriğin küçük enjeksiyonlarla uygulanmasını ifade eden bir yöntemdir. Kullanılan içerik ve uygulama bölgesi ayrıca değerlendirilir.</dd></div>
-            </dl>
-          </section>
-
           <section id="uygulamalar" className={styles.options} aria-labelledby="youth-options">
             <header className={styles.sectionHeading}>
               <div><p className={styles.kicker}>Uygulama seçenekleri</p><h2 id="youth-options">Hangi uygulama <em>neyi içeriyor?</em></h2></div>
