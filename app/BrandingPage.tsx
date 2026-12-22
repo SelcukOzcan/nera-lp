@@ -210,7 +210,32 @@ export default function BrandingPage() {
             <nav className="footer-links" aria-label="Sayfa bağlantıları"><span>Sayfa içeriği</span><a href="#nera">Nera&apos;yı tanıyın</a><a href="#hizmetler">Hizmetler</a><a href="#hekimler">Hekimler</a><a href="#klinik">Klinik</a><a href="#sss">Sık Sorulanlar</a><a href="#contact">Görüşme formu</a></nav>
             <div className="footer-contact"><span>İletişim</span><a href="tel:+905339220251"><small>Bilgi &amp; randevu</small>0533 922 02 51</a><a href="mailto:info@neraclinic.com"><small>E-posta</small>info@neraclinic.com</a><a href="https://maps.google.com/?q=%C5%9Eenlikk%C3%B6y,+Florya+Cd.+No:47/1,+34153+Bak%C4%B1rk%C3%B6y/%C4%B0stanbul" target="_blank" rel="noopener"><small>Florya · İstanbul</small>Şenlikköy, Florya Cd. No:47/1, Bakırköy</a></div>
           </div>
-          <div className="footer-bottom"><p>Bu sayfadaki içerikler genel bilgilendirme amaçlıdır. Uygunluk ve uygulama planı kişiden kişiye değişebilir.</p><nav aria-label="Yasal bağlantılar"><a href="#">Gizlilik Politikası</a><span>© 2026 Nera Clinic</span></nav></div>
+          <div className="footer-bottom">
+            <p>Bu sayfadaki içerikler genel bilgilendirme amaçlıdır. Uygunluk ve uygulama planı kişiden kişiye değişebilir.</p>
+            <nav aria-label="Yasal bağlantılar">
+              <a href="#">Gizlilik Politikası</a>
+              <span>© 2026 Nera Clinic</span>
+              <a
+                className="footer-credit"
+                href="https://optimect.com.tr/"
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                aria-label="Tasarım ajansı web sitesi"
+                data-nosnippet
+              >
+                <span>Designed by</span>
+                <Image
+                  src="https://optimect.com.tr/wp-content/uploads/2026/07/Optimect-Logo-Vertical-White-300x67.png"
+                  alt=""
+                  width="300"
+                  height="67"
+                  loading="lazy"
+                  aria-hidden="true"
+                  unoptimized
+                />
+              </a>
+            </nav>
+          </div>
         </div>
       </footer>
 
