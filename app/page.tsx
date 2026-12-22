@@ -7,6 +7,7 @@ import HairTreatmentsPage from "./HairTreatmentsPage";
 import YouthCarePage from "./YouthCarePage";
 import SiteHeader from "./SiteHeader";
 import LeadForm from "./LeadForm";
+import FooterCredit from "./FooterCredit";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -189,7 +190,7 @@ function LaserPage() {
             <div className="footer-contact"><span>İletişim</span><a href="tel:+905339220251"><small>Bilgi &amp; randevu</small>0533 922 02 51</a><a href="mailto:info@neraclinic.com"><small>E-posta</small>info@neraclinic.com</a><a href="https://maps.google.com/?q=%C5%9Eenlikk%C3%B6y,+Florya+Cd.+No:47/1,+34153+Bak%C4%B1rk%C3%B6y/%C4%B0stanbul" target="_blank" rel="noopener"><small>Florya · İstanbul</small>Şenlikköy, Florya Cd. No:47/1, Bakırköy</a></div>
           </div>
 
-          <div className="footer-bottom"><p>Bu sayfadaki içerikler bilgilendirme amaçlıdır. Uygunluk ve uygulama planı kişiden kişiye değişebilir.</p><nav aria-label="Yasal bağlantılar"><a href="#">Gizlilik Politikası</a><span>© 2026 Nera Clinic</span></nav></div>
+          <div className="footer-bottom"><p>Bu sayfadaki içerikler bilgilendirme amaçlıdır. Uygunluk ve uygulama planı kişiden kişiye değişebilir.</p><nav aria-label="Yasal bağlantılar"><a href="#">Gizlilik Politikası</a><span>© 2026 Nera Clinic</span><FooterCredit /></nav></div>
         </div>
       </footer>
 

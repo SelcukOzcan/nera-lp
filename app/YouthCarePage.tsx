@@ -3,6 +3,7 @@ import BrandingExperience from "./BrandingExperience";
 import LeadForm from "./LeadForm";
 import SiteHeader from "./SiteHeader";
 import styles from "./youth-care.module.css";
+import FooterCredit from "./FooterCredit";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const service = "Gençlik aşısı ve mezoterapi";
@@ -198,7 +199,7 @@ export default function YouthCarePage() {
           </div>
           <div className="footer-bottom">
             <p>Son güncelleme: <time dateTime="2026-11-21">21 Kasım 2026</time> · Site editörü: <a href="mailto:info@neraclinic.com">info@neraclinic.com</a></p>
-            <nav aria-label="Yasal bağlantılar"><a href="https://neraclinic.com/kvkk/" target="_blank" rel="noopener noreferrer">KVKK aydınlatma metni</a><span>© 2026 Nera Clinic</span></nav>
+            <nav aria-label="Yasal bağlantılar"><a href="https://neraclinic.com/kvkk/" target="_blank" rel="noopener noreferrer">KVKK aydınlatma metni</a><span>© 2026 Nera Clinic</span><FooterCredit /></nav>
           </div>
         </div>
       </footer>

@@ -4,6 +4,7 @@ import BrandHeroSlider from "./BrandHeroSlider";
 import BrandServicesCarousel from "./BrandServicesCarousel";
 import SiteHeader from "./SiteHeader";
 import LeadForm from "./LeadForm";
+import FooterCredit from "./FooterCredit";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -215,25 +216,7 @@ export default function BrandingPage() {
             <nav aria-label="Yasal bağlantılar">
               <a href="#">Gizlilik Politikası</a>
               <span>© 2026 Nera Clinic</span>
-              <a
-                className="footer-credit"
-                href="https://optimect.com.tr/"
-                target="_blank"
-                rel="nofollow noopener noreferrer"
-                aria-label="Tasarım ajansı web sitesi"
-                data-nosnippet
-              >
-                <span>Designed by</span>
-                <Image
-                  src="https://optimect.com.tr/wp-content/uploads/2026/07/Optimect-Logo-Vertical-White-300x67.png"
-                  alt=""
-                  width="300"
-                  height="67"
-                  loading="lazy"
-                  aria-hidden="true"
-                  unoptimized
-                />
-              </a>
+              <FooterCredit />
             </nav>
           </div>
         </div>

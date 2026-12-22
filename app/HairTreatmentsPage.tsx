@@ -4,6 +4,7 @@ import BrandServicesCarousel from "./BrandServicesCarousel";
 import BrandingExperience from "./BrandingExperience";
 import SiteHeader from "./SiteHeader";
 import LeadForm from "./LeadForm";
+import FooterCredit from "./FooterCredit";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const whatsapp = "https://wa.me/905441149094?text=Merhaba%2C%20Nera%20Clinic%20sa%C3%A7%20tedavileri%20ve%20sa%C3%A7%20eksozomu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.";
@@ -263,7 +264,7 @@ export default function HairTreatmentsPage() {
       <div className="footer-inner">
         <section className="footer-conversion" aria-labelledby="hair-footer-title"><div><span className="footer-eyebrow">Nera Clinic · Saç tedavileri</span><h2 id="hair-footer-title">Saç dökülmesinde ilk adım, <em>doğru değerlendirme.</em></h2><p>Saçlı deri, dökülme tipi ve kişisel ihtiyacınıza göre şekillenen hekim yaklaşımını konuşalım.</p></div><div className="footer-buttons"><a className="footer-button footer-button-primary" href="#contact"><span>Saç değerlendirmesi planlayın</span><Arrow /></a><a className="footer-button" href={whatsapp} target="_blank" rel="noopener"><span>WhatsApp ile görüşün</span><b aria-hidden="true">→</b></a></div></section>
         <div className="footer-main"><div className="footer-brand"><Image src={`${basePath}/images/nera-logo.webp`} alt="Nera Clinic" width={230} height={50} /><p>Saç dökülmesinde hekim değerlendirmesi, kişisel planlama ve açık süreç iletişimini bir araya getiren klinik yaklaşım.</p></div><nav className="footer-links" aria-label="Saç tedavileri sayfa bağlantıları"><span>Sayfa içeriği</span><a href="#yaklasim">Yaklaşım</a><a href="#uygulamalar">Uygulamalar</a><a href="#mezoterapi">Size özel protokol</a><a href="#neden-nera">Neden Nera?</a><a href="#hekimler">Hekimler</a><a href="#sac-ekimi">Saç ekimi</a><a href="#surec">Süreç</a><a href="#sss">Sık Sorulanlar</a><a href="#contact">Görüşme formu</a></nav><div className="footer-contact"><span>İletişim</span><a href="tel:+905339220251"><small>Bilgi &amp; randevu</small>0533 922 02 51</a><a href="mailto:info@neraclinic.com"><small>E-posta</small>info@neraclinic.com</a><a href="https://maps.google.com/?q=%C5%9Eenlikk%C3%B6y,+Florya+Cd.+No:47/1,+34153+Bak%C4%B1rk%C3%B6y/%C4%B0stanbul" target="_blank" rel="noopener"><small>Florya · İstanbul</small>Şenlikköy, Florya Cd. No:47/1, Bakırköy</a></div></div>
-        <div className="footer-bottom"><p>Bu sayfadaki içerikler genel bilgilendirme amaçlıdır; tanı veya tedavi önerisi yerine geçmez. Uygunluk, içerik ve uygulama planı kişiden kişiye değişebilir. Son güncelleme: 20 Kasım 2026 · İçerik editörü: Nera Clinic.</p><nav aria-label="Yasal bağlantılar"><a href="https://neraclinic.com/kvkk/" target="_blank" rel="noopener">Gizlilik Politikası</a><span>© 2026 Nera Clinic</span></nav></div>
+        <div className="footer-bottom"><p>Bu sayfadaki içerikler genel bilgilendirme amaçlıdır; tanı veya tedavi önerisi yerine geçmez. Uygunluk, içerik ve uygulama planı kişiden kişiye değişebilir. Son güncelleme: 20 Kasım 2026 · İçerik editörü: Nera Clinic.</p><nav aria-label="Yasal bağlantılar"><a href="https://neraclinic.com/kvkk/" target="_blank" rel="noopener">Gizlilik Politikası</a><span>© 2026 Nera Clinic</span><FooterCredit /></nav></div>
       </div>
     </footer>
 
