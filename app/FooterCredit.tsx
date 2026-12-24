@@ -8,9 +8,8 @@ export default function FooterCredit() {
       target="_blank"
       rel="nofollow noopener noreferrer"
       aria-label="Tasarım ajansı web sitesi"
-      data-nosnippet
     >
-      <span>Designed by</span>
+      <span lang="en" data-nosnippet>DESIGNED BY</span>
       <Image
         src="https://optimect.com.tr/wp-content/uploads/2026/07/Optimect-Logo-Vertical-White-300x67.png"
         alt=""
